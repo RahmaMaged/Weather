@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poetsen+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/index.css" />
+  </head>
+
+  <body>
+    <header>
+      <div
+        class="container d-flex justify-content-between align-items-center py-4"
+      >
+        <div class="icon">
+          <a class="text-decoration-none" href="">
+            <div class="d-flex justify-content-center align-items-center">
+              <img
+                src="./images/logo@2x.png"
+                alt="Weather Logo"
+                class="d-block"
+              />
+              <div class="icon-text d-flex flex-column ms-3">
+                <h1 class="text-white">Weather</h1>
+                <p class="text-white">tagline goes here</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="links">
+          <ul
+            class="d-flex justify-content-center align-items-center list-unstyled"
+          >
+            <li class="mx-3 px-3 rounded-pill">
+              <a class="text-decoration-none" href="">Home</a>
+            </li>
+            <li class="mx-3 px-3 rounded-pill">
+              <a class="text-decoration-none" href="">News</a>
+            </li>
+            <li class="mx-3 px-3 rounded-pill">
+              <a class="text-decoration-none" href=""
+                >Live Cameras</a
+              >
+            </li>
+            <li class="mx-3 px-3 rounded-pill">
+              <a class="text-decoration-none" href="">Photos</a>
+            </li>
+            <li class="mx-3 px-3 rounded-pill">
+              <a class="text-decoration-none" href="">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <section class="search">
+      <div class="container d-flex justify-content-center">
+        <input
+          type="search"
+          id="search"
+          name="search"
+          class="rounded-pill border-0"
+          placeholder="Find your location..."
+        />
+        <button id="searchBtn" class="rounded-pill border-0 text-white">Find</button>
+      </div>
+    </section>
+
+    <section class="weather-table">
+      <div class="container">
+        <div id="row" class="row d-flex justify-content-center align-items-center">
+      
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container py-4">
+        <div class="row d-flex justify-content-center align-items-center">
+          <div class="col-lg-8 section1">
+            <div class="d-flex my-3">
+              <input
+                type="text"
+                id="search"
+                name="search"
+                class="rounded-pill border-0 w-100"
+                placeholder="Enter your email to subscribe..."
+              />
+              <button class="rounded-pill border-0 text-white">
+                Subscribe
+              </button>
+            </div>
+
+            <p>
+              Copyright 2014 Company name. Designed by Themezy. All rights
+              reserved
+            </p>
+          </div>
+
+          <div class="col-lg-4 section2">
+            <ul class="list-unstyled d-flex justify-content-center align-items-center">
+              <li>
+                <a href=""><i class="fa-brands fa-facebook-f rounded-circle mx-2"></i></a>
+              </li>
+              <li>
+                <a href=""><i class="fa-brands fa-twitter rounded-circle mx-2"></i></a>
+              </li>
+              <li>
+                <a href=""><i class="fa-brands fa-google rounded-circle mx-2"></i></i></a>
+              </li>
+              <li>
+                <a href=""><i class="fa-brands fa-pinterest-p rounded-circle mx-2"></i></i></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>

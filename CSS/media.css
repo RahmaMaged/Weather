@@ -1,0 +1,43 @@
+/*   Breakpoints    */
+
+/* XS -> ex : smart watches*/
+@media all and (width < 640px) {
+  .xs-100 {
+    width: 100%;
+  }
+}
+
+/* S -> ex : smart phones*/
+@media all and (640px <= width < 768px) {
+  .s-100 {
+    width: 100%;
+  }
+}
+
+/* MD -> ex : ipad , mac 13 inch*/
+@media all and (768px <= width < 1024px) {
+  .md-50 {
+    width: 50%;
+  }
+}
+
+/* LG -> ex : laptop*/
+@media all and (1024px <= width < 1280px) {
+  .lg-33 {
+    width: 33.33333%;
+  }
+}
+
+/* XL -> */
+@media all and (1280px <= width < 1536px) {
+  .xl-25 {
+    width: 25%;
+  }
+}
+
+/* XXL -> ex : smart tv*/
+@media all and (1536px <= width) {
+  .xxl-20 {
+    width: 20%;
+  }
+}
